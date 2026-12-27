@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CampusFind</title>
+<link rel="stylesheet" href="style.css">
+<header>
+  <b>🛡️ CampusFind</b>
+  <a href="lost.html">+ Report item</a>
+</header>
+<h1>Reunite students with their belongings.</h1>
+<p>Report what you've lost, post what you've found, and get items back to their owners.</p>
+<a class="card" href="lost.html">🔍 <b>I lost something</b><br>Report it and check what others have found</a>
+<a class="card" href="found.html">📦 <b>I found something</b><br>Post it so the owner can identify it</a>
+<div class="stats">
+  <div><h2 id="lost">0</h2>Lost reports</div>
+  <div><h2 id="found">0</h2>Found reports</div>
+</div>
+<p><a href="reports.html">View all reports</a></p>
+
+<style>
+.box{background:rgba(20,20,80,.3);padding:20px;border-radius:20px;margin:15px 0}
+</style>
+
+<h2>Announcements</h2>
+<div class="box">
+  <b>🟢 Latest reports</b>
+  <div id="latest">No announcements yet.</div>
+</div>
+<div class="box">
+  <b>🛡️ Official notices</b>
+  <p>Verify ownership before returning an item.</p>
+  <p>Never show ID or card numbers in photos.</p>
+</div>
+
+<h2>How it works</h2>
+<div class="box"><b>1. Report</b><br>Add the item's details.</div>
+<div class="box"><b>2. Match</b><br>Check reports to find your item.</div>
+<div class="box"><b>3. Reunite</b><br>Verify and return the item.</div>
+<script src="script.js"></script>

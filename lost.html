@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Report Lost Item</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Lost Item</h1>
+  <form>
+    <input type="text" placeholder="Item name" maxlength="50" required><br><br>
+    <textarea placeholder="Description" maxlength="300" required></textarea><br><br>
+    <input type="date" required><br><br>
+    <input type="text" placeholder="Location" maxlength="50" required><br><br>
+    <select required>
+      <option value="">Select category</option>
+      <option>Books</option>
+      <option>Electronics</option>
+      <option>Keys</option>
+      <option>Wallet / ID Card</option>
+      <option>Other</option>
+    </select><br><br>
+    <input type="file" accept="image/*"><br><br>
+    <button type="submit">Submit</button>
+  </form>
+  <a href="index.html">Back to Home</a>
+  <script src="script.js"></script>
+</body>
+</html>
